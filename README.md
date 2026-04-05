@@ -228,7 +228,7 @@ CHRONA is used by people navigating the worst moments of their lives. Every desi
 
 ## Team
 
-Built for [Hackathon Name] 2026.
+Built for Eclipse 6.0 2026.
 
 ---
 

@@ -1,0 +1,286 @@
+﻿  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpeci    fied: 
+(:String) [    ], 
+RemoteExceptio    n
+    + FullyQualifiedE    
+rrorId : NativeCo    
+mmandError
+ 
+Failed to compile.
+
+./src/app/judge/layout.tsx
+5:31  Error: 'FileText' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+5:41  Error: 'Database' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+
+./src/app/judge/page.tsx
+7:28  Error: 'Scale' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+8:51  Error: 'Briefcase' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+133:115  Error: `"` can 
+be escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+133:126  Error: `"` can 
+be escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+
+./src/app/lawyer/cases/pag
+e.tsx
+4:26  Error: 'Case' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+6:24  Error: 'FileText' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+6:41  Error: 'Calendar' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+6:79  Error: 'BadgeCheck' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+6:91  Error: 'Scale' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+186:25  Error: Unexpected 
+any. Specify a different 
+type.  @typescript-eslint/
+no-explicit-any
+
+./src/app/lawyer/intake/pa
+ge.tsx
+5:10  Error: 'motion' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+10:10  Error: 
+'BNSMappingPanel' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+14:3  Error: 
+'LayoutDashboard' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+14:30  Error: 'Users' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+15:16  Error: 'Clock' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+
+./src/app/lawyer/layout.ts
+x
+6:33  Error: 'Clock' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+
+./src/app/lawyer/page.tsx
+8:17  Error: 
+'ArrowUpRight' is defined 
+but never used.  @typescri
+pt-eslint/no-unused-vars
+8:38  Error: 'Briefcase' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+
+./src/components/ingestion
+/AudioRecorder.tsx
+18:33  Error: Unexpected 
+any. Specify a different 
+type.  @typescript-eslint/
+no-explicit-any
+23:44  Error: Unexpected 
+any. Specify a different 
+type.  @typescript-eslint/
+no-explicit-any
+23:81  Error: Unexpected 
+any. Specify a different 
+type.  @typescript-eslint/
+no-explicit-any
+30:51  Error: Unexpected 
+any. Specify a different 
+type.  @typescript-eslint/
+no-explicit-any
+51:16  Error: 'e' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+148:98  Error: `"` can be 
+escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+148:109  Error: `"` can 
+be escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+
+./src/components/ingestion
+/EvidenceUploader.tsx
+8:41  Error: 'FileText' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+8:51  Error: 'ImageIcon' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+8:62  Error: 'Video' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+
+./src/components/ingestion
+/MediaPipeTracker.tsx
+4:10  Error: 'Progress' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+7:18  Error: 
+'AnimatePresence' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+9:10  Error: 'Activity' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+9:20  Error: 'User' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+14:9  Warning: The 
+'transcript' logical 
+expression could make the 
+dependencies of useEffect 
+Hook (at line 47) change 
+on every render. Move it 
+inside the useEffect 
+callback. Alternatively, 
+wrap the initialization 
+of 'transcript' in its 
+own useMemo() Hook.  react
+-hooks/exhaustive-deps
+187:17  Error: `'` can be 
+escaped with `&apos;`, 
+`&lsquo;`, `&#39;`, 
+`&rsquo;`.  react/no-unesc
+aped-entities
+
+./src/components/ingestion
+/WitnessForm.tsx
+6:33  Error: 'Database' 
+is defined but never 
+used.  @typescript-eslint/
+no-unused-vars
+6:43  Error: 'Scale' is 
+defined but never used.  @
+typescript-eslint/no-unuse
+d-vars
+126:93  Error: `"` can be 
+escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+126:107  Error: `"` can 
+be escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+
+./src/components/legal/BNS
+MappingPanel.tsx
+83:25  Error: `"` can be 
+escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+83:43  Error: `"` can be 
+escaped with `&quot;`, 
+`&ldquo;`, `&#34;`, 
+`&rdquo;`.  react/no-unesc
+aped-entities
+
+./src/components/timeline/
+UnifiedTimeline.tsx
+49:9  Warning: The 
+'transcript' logical 
+expression could make the 
+dependencies of useMemo 
+Hook (at line 123) change 
+on every render. Move it 
+inside the useMemo 
+callback. Alternatively, 
+wrap the initialization 
+of 'transcript' in its 
+own useMemo() Hook.  react
+-hooks/exhaustive-deps
+50:9  Warning: The 
+'evidence' logical 
+expression could make the 
+dependencies of useMemo 
+Hook (at line 123) change 
+on every render. Move it 
+inside the useMemo 
+callback. Alternatively, 
+wrap the initialization 
+of 'evidence' in its own 
+useMemo() Hook.  react-hoo
+ks/exhaustive-deps
+51:9  Warning: The 
+'witnesses' logical 
+expression could make the 
+dependencies of useMemo 
+Hook (at line 123) change 
+on every render. Move it 
+inside the useMemo 
+callback. Alternatively, 
+wrap the initialization 
+of 'witnesses' in its own 
+useMemo() Hook.  react-hoo
+ks/exhaustive-deps
+
+info  - Need to disable 
+some ESLint rules? Learn 
+more here: https://nextjs.
+org/docs/basic-features/es
+lint#disabling-rules
